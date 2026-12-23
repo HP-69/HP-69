@@ -1,48 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="Hard Patel (@HP-69)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="Hard Patel — Aspiring Software Engineer">
   <title>Hard Patel — @HP-69</title>
   <defs>
-    <!-- Vivid Aurora Text Gradient -->
     <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8">
-        <animate attributeName="stop-color" values="#38bdf8;#a78bfa;#fb7185;#38bdf8" dur="8s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#38bdf8;#34d399;#a78bfa;#38bdf8" dur="8s" repeatCount="indefinite" />
       </stop>
       <stop offset="50%" stop-color="#a78bfa">
-        <animate attributeName="stop-color" values="#a78bfa;#fb7185;#34d399;#a78bfa" dur="8s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#a78bfa;#38bdf8;#fb7185;#a78bfa" dur="8s" repeatCount="indefinite" />
       </stop>
       <stop offset="100%" stop-color="#fb7185">
-        <animate attributeName="stop-color" values="#fb7185;#34d399;#38bdf8;#fb7185" dur="8s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#fb7185;#a78bfa;#34d399;#fb7185" dur="8s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
 
     <linearGradient id="laser-line" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
       <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.95" />
-      <stop offset="50%" stop-color="#a78bfa" stop-opacity="1" />
-      <stop offset="75%" stop-color="#fb7185" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#fb7185" stop-opacity="0" />
-    </linearGradient>
-
-    <linearGradient id="pill-stroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="100%" stop-color="#a78bfa" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="1" />
+      <stop offset="75%" stop-color="#a78bfa" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
     </linearGradient>
 
     <radialGradient id="aura-cyan" cx="30%" cy="52%" r="28%" gradientUnits="objectBoundingBox">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
-      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.06" />
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20" />
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.05" />
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
     </radialGradient>
 
     <radialGradient id="aura-violet" cx="50%" cy="48%" r="28%" gradientUnits="objectBoundingBox">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22" />
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.20" />
       <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0.05" />
       <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="aura-rose" cx="70%" cy="52%" r="26%" gradientUnits="objectBoundingBox">
-      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.16" />
-      <stop offset="70%" stop-color="#f43f5e" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0" />
+    <radialGradient id="aura-green" cx="70%" cy="52%" r="26%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16" />
+      <stop offset="70%" stop-color="#34d399" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
     </radialGradient>
 
     <filter id="soft-glow" x="-20%" y="-20%" width="140%" height="140%">
@@ -54,8 +48,8 @@
     </filter>
 
     <style>
-      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
       @keyframes floatY {
         0%, 100% { transform: translateY(0px); opacity: 0.7; }
         50% { transform: translateY(-7px); opacity: 1; }
@@ -67,49 +61,47 @@
     </style>
   </defs>
 
-  <!-- Seamless Ambient Glows (NO card box, NO border, NO macOS chrome!) -->
+  <!-- Seamless Ambient Glows (NO card box, NO border) -->
   <rect width="960" height="220" fill="url(#aura-cyan)" />
   <rect width="960" height="220" fill="url(#aura-violet)" />
-  <rect width="960" height="220" fill="url(#aura-rose)" />
+  <rect width="960" height="220" fill="url(#aura-green)" />
 
   <!-- Subtle Floating Sparks -->
   <circle cx="148" cy="56" r="2.2" fill="#38bdf8" class="p1" filter="url(#soft-glow)" />
-  <circle cx="812" cy="48" r="2.4" fill="#fb7185" class="p2" filter="url(#soft-glow)" />
-  <circle cx="868" cy="144" r="2" fill="#34d399" class="p3" filter="url(#soft-glow)" />
+  <circle cx="812" cy="48" r="2.4" fill="#34d399" class="p2" filter="url(#soft-glow)" />
+  <circle cx="868" cy="144" r="2" fill="#fb7185" class="p3" filter="url(#soft-glow)" />
   <circle cx="96" cy="150" r="1.8" fill="#a78bfa" class="p4" filter="url(#soft-glow)" />
 
-  <!-- Top Eyebrow Label -->
+  <!-- Top Eyebrow Label: ONLY Aspiring Software Engineer -->
   <g transform="translate(480, 34)">
-    <line x1="-155" y1="-4" x2="-104" y2="-4" stroke="url(#laser-line)" stroke-width="1.2" opacity="0.8" />
-    <text x="0" y="0" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#a78bfa" letter-spacing="3.2">ENGINEER · BUILDER · CODER</text>
-    <line x1="104" y1="-4" x2="155" y2="-4" stroke="url(#laser-line)" stroke-width="1.2" opacity="0.8" />
+    <line x1="-186" y1="-4" x2="-130" y2="-4" stroke="url(#laser-line)" stroke-width="1.2" opacity="0.8" />
+    <text x="0" y="0" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#a78bfa" letter-spacing="2.8">ASPIRING SOFTWARE ENGINEER</text>
+    <line x1="130" y1="-4" x2="186" y2="-4" stroke="url(#laser-line)" stroke-width="1.2" opacity="0.8" />
   </g>
 
-  <!-- Massive Open Floating Typography -->
+  <!-- Massive Open Floating Name -->
   <text x="480" y="114" text-anchor="middle" class="sans" font-size="76" font-weight="900" letter-spacing="-2.4" fill="url(#name-grad)" filter="url(#soft-glow)">Hard Patel</text>
 
-  <!-- Sleek Handle + Focus Line -->
-  <g transform="translate(480, 148)">
-    <text x="0" y="0" text-anchor="middle" class="mono" font-size="14.5" font-weight="600" fill="#e2e8f0" letter-spacing="0.4">
-      <tspan fill="#38bdf8">@HP-69</tspan>
-      <tspan fill="#475569">  ·  </tspan>
-      <tspan fill="#f8fafc">Systems Engineering</tspan>
-      <tspan fill="#475569">  ·  </tspan>
-      <tspan fill="#a78bfa">Databases</tspan>
-      <tspan fill="#475569">  ·  </tspan>
-      <tspan fill="#34d399">Real-Time Web</tspan>
-    </text>
-  </g>
+  <!-- Handle + Focus Line (Full-Stack, Databases, CS Fundamentals) -->
+  <text x="480" y="148" text-anchor="middle" class="mono" font-size="14" font-weight="600" fill="#e2e8f0" letter-spacing="0.4">
+    <tspan fill="#38bdf8">@HP-69</tspan>
+    <tspan fill="#475569">  ·  </tspan>
+    <tspan fill="#f8fafc">Full-Stack Development</tspan>
+    <tspan fill="#475569">  ·  </tspan>
+    <tspan fill="#34d399">Databases</tspan>
+    <tspan fill="#475569">  ·  </tspan>
+    <tspan fill="#fb7185">CS Fundamentals</tspan>
+  </text>
 
   <!-- Tagline -->
   <text x="480" y="178" text-anchor="middle" class="sans" font-size="14" fill="#94a3b8" letter-spacing="0.2">
-    Building low-latency streaming brokers, relational databases, and real-time platforms from scratch.
+    Building full-stack web apps, relational databases, and event-streaming brokers from scratch.
   </text>
 
-  <!-- Vivid Animated Laser Accent Line -->
+  <!-- Animated Laser Underline -->
   <rect x="130" y="198" width="700" height="2.4" rx="1.2" fill="url(#laser-line)" />
   <circle cx="130" cy="199.2" r="3" fill="#ffffff" opacity="0.95" filter="url(#soft-glow)">
     <animate attributeName="cx" values="180;780;180" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1; 0.4 0 0.2 1" />
-    <animate attributeName="fill" values="#38bdf8;#fb7185;#34d399;#38bdf8" dur="5.5s" repeatCount="indefinite" />
+    <animate attributeName="fill" values="#38bdf8;#34d399;#a78bfa;#38bdf8" dur="5.5s" repeatCount="indefinite" />
   </circle>
 </svg>

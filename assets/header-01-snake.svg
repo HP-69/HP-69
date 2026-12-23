@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 44" width="960" height="44" role="img" aria-label="01 Contribution Heatmap Snake">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39d353" />
+      <stop offset="50%" stop-color="#26a641" />
+      <stop offset="100%" stop-color="#0b1f14" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <!-- Green Heatmap Grid Icon -->
+  <g transform="translate(8, 10)">
+    <rect x="2" y="2" width="5.5" height="5.5" rx="1.2" fill="#0e4429" />
+    <rect x="9.2" y="2" width="5.5" height="5.5" rx="1.2" fill="#26a641" />
+    <rect x="16.4" y="2" width="5.5" height="5.5" rx="1.2" fill="#39d353" />
+    <rect x="2" y="9.2" width="5.5" height="5.5" rx="1.2" fill="#006d32" />
+    <rect x="9.2" y="9.2" width="5.5" height="5.5" rx="1.2" fill="#39d353" />
+    <rect x="16.4" y="9.2" width="5.5" height="5.5" rx="1.2" fill="#26a641" />
+    <rect x="2" y="16.4" width="5.5" height="5.5" rx="1.2" fill="#26a641" />
+    <rect x="9.2" y="16.4" width="5.5" height="5.5" rx="1.2" fill="#0e4429" />
+    <rect x="16.4" y="16.4" width="5.5" height="5.5" rx="1.2" fill="#39d353" />
+  </g>
+  <text x="42" y="27" class="mono" font-size="13" font-weight="800" fill="#39d353">01</text>
+  <text x="70" y="27" class="sans" font-size="17" font-weight="800" fill="#f8fafc" letter-spacing="1.4">CONTRIBUTION HEATMAP &amp; SNAKE</text>
+  <rect x="8" y="38" width="944" height="2" rx="1" fill="url(#accent)" />
+  <circle cx="806" cy="21" r="3.5" fill="#39d353">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="950" y="25" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#39d353" letter-spacing="1">AUTO-UPDATED DAILY</text>
+</svg>
