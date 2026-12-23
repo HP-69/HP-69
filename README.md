@@ -19,8 +19,6 @@
 <!-- ANCHOR NAV -->
 <p align="center">
   <sub>
-    <a href="#heatmap-snake"><strong>Heatmap Snake</strong></a>
-    &nbsp;·&nbsp;
     <a href="#projects"><strong>Projects</strong></a>
     &nbsp;·&nbsp;
     <a href="#tech-stack"><strong>Tech Stack</strong></a>
@@ -90,7 +88,7 @@
 <p>
   <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Node.js_22%2B-0f172a?style=flat-square&logo=nodedotjs&logoColor=5fa04e" alt="Node.js 22+" />
-  <img src="https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=postgresql&logoColor=60a5fa" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjBhNWZhIiBzdHJva2Utd2lkdGg9IjIuMiI+PGVsbGlwc2UgY3g9IjEyIiBjeT0iNS41IiByeD0iOCIgcnk9IjMiLz48cGF0aCBkPSJNNCA1LjV2MTNjMCAxLjY2IDMuNTggMyA4IDNzOC0xLjM0IDgtM3YtMTNNNCAxMmMwIDEuNjYgMy41OCAzIDggM3M4LTEuMzQgOC0zIi8+PC9zdmc%2B" alt="SQL" />
   <img src="https://img.shields.io/badge/Zero_Deps-0f172a?style=flat-square&logo=typescript&logoColor=fb7185" alt="Zero Dependencies" />
 </p>
 
@@ -116,7 +114,6 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Express_5-0f172a?style=flat-square&logo=express&logoColor=f8fafc" alt="Express 5" />
   <img src="https://img.shields.io/badge/Socket.IO-0f172a?style=flat-square&logo=socketdotio&logoColor=f8fafc" alt="Socket.IO" />
-  <img src="https://img.shields.io/badge/WebRTC-0f172a?style=flat-square&logo=webrtc&logoColor=34d399" alt="WebRTC" />
   <img src="https://img.shields.io/badge/MongoDB-0f172a?style=flat-square&logo=mongodb&logoColor=47a248" alt="MongoDB" />
 </p>
 
@@ -124,8 +121,8 @@
   <img src="assets/workflows/ping.svg" alt="Ping Real Code Flow" width="100%" />
 </p>
 
-- Full-stack real-time chat platform featuring **E2EE private rooms**, offline message queueing (**LocalForage**), 24h statuses, per-person read receipts, and **1:1 voice/video calls over WebRTC**.
-- Backed by **Express 5 REST routes**, a **Socket.IO gateway** (`gateway.js`, `hub.js`, `calls.js`), a background **sweeper job** for expired statuses and empty rooms, **Mongoose**, and **GridFS** chunked media uploads.
+- Full-stack real-time chat platform featuring **E2EE private rooms**, offline message queueing (**LocalForage**), 24h statuses, and per-person read receipts.
+- Backed by **Express 5 REST routes**, a **Socket.IO gateway** (`gateway.js`, `hub.js`), a background **sweeper job** for expired statuses and empty rooms, **Mongoose**, and **GridFS** chunked media uploads.
 
 <br />
 

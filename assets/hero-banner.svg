@@ -82,15 +82,13 @@
   <!-- Massive Open Floating Name -->
   <text x="480" y="114" text-anchor="middle" class="sans" font-size="76" font-weight="900" letter-spacing="-2.4" fill="url(#name-grad)" filter="url(#soft-glow)">Hard Patel</text>
 
-  <!-- Handle + Focus Line (Full-Stack, Databases, CS Fundamentals) -->
-  <text x="480" y="148" text-anchor="middle" class="mono" font-size="14" font-weight="600" fill="#e2e8f0" letter-spacing="0.4">
+  <!-- Handle + Focus Line -->
+  <text x="480" y="148" text-anchor="middle" class="mono" font-size="14.5" font-weight="600" fill="#e2e8f0" letter-spacing="0.4">
     <tspan fill="#38bdf8">@HP-69</tspan>
     <tspan fill="#475569">  ·  </tspan>
-    <tspan fill="#f8fafc">Full-Stack Development</tspan>
+    <tspan fill="#f8fafc">Full Stack</tspan>
     <tspan fill="#475569">  ·  </tspan>
-    <tspan fill="#34d399">Databases</tspan>
-    <tspan fill="#475569">  ·  </tspan>
-    <tspan fill="#fb7185">CS Fundamentals</tspan>
+    <tspan fill="#a78bfa">Computer Science</tspan>
   </text>
 
   <!-- Tagline -->
