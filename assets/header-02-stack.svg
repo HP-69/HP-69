@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 44" width="960" height="44" role="img" aria-label="02 Tech Stack and CS Fundamentals">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="45%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#0d101b" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <!-- Icon: CPU / Chip -->
+  <g transform="translate(8, 10)" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5" y="5" width="14" height="14" rx="2" fill="#a78bfa" fill-opacity="0.16" />
+    <rect x="9" y="9" width="6" height="6" rx="1" />
+    <path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3" />
+  </g>
+  <text x="42" y="27" class="mono" font-size="13" font-weight="800" fill="#a78bfa">02</text>
+  <text x="70" y="27" class="sans" font-size="17" font-weight="800" fill="#f8fafc" letter-spacing="1.4">TECH STACK &amp; CS FUNDAMENTALS</text>
+  <rect x="8" y="38" width="944" height="2" rx="1" fill="url(#accent)" />
+  <text x="950" y="25" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#fbbf24" letter-spacing="1">SKILLS &amp; CORE CS</text>
+</svg>

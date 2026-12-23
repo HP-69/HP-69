@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 54" width="960" height="54" role="img" aria-label="P1 StreamLog Persistent Event Streaming Broker">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 48" width="960" height="48" role="img" aria-label="StreamLog Persistent Event Streaming Broker">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#13161c" />
-      <stop offset="100%" stop-color="#0f1217" />
+    <linearGradient id="btn-g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a78bfa" />
     </linearGradient>
     <style>
-      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace; }
       .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
     </style>
   </defs>
-  <rect x="0.5" y="0.5" width="959" height="53" rx="10" fill="url(#bg)" stroke="#252a34" stroke-width="1" />
-  <rect x="0.5" y="0.5" width="959" height="2" rx="1" fill="#ff4d4d" fill-opacity="0.85" />
-  <!-- P1 Pill -->
-  <rect x="16" y="13" width="44" height="28" rx="7" fill="#ff4d4d" fill-opacity="0.16" stroke="#ff4d4d" stroke-opacity="0.55" stroke-width="1" />
-  <text x="38" y="31.5" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#ff4d4d">P1</text>
-  <!-- Title & Subtitle -->
-  <text x="74" y="32" class="mono" font-size="17" font-weight="700" fill="#f0f6fc">StreamLog</text>
-  <text x="184" y="31.5" class="sans" font-size="13.5" fill="#8b949e">·  Persistent Event Streaming Broker</text>
-  <!-- Repo Badge -->
-  <rect x="854" y="14" width="90" height="26" rx="6" fill="#0d0f12" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1" />
-  <text x="899" y="31" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#fbbf24" letter-spacing="0.6">REPO ↗</text>
+  <!-- Left Icon Box -->
+  <rect x="4" y="6" width="36" height="36" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.2" />
+  <g transform="translate(10, 12)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 12h4l2-5 4 10 3-7 2 2h5" />
+  </g>
+  <!-- Index + Title -->
+  <text x="54" y="30" class="sans" font-size="20" font-weight="800" fill="#f8fafc">StreamLog</text>
+  <text x="164" y="29" class="sans" font-size="13.5" fill="#94a3b8">Persistent Event Streaming Broker</text>
+  <!-- Repo Button -->
+  <rect x="838" y="10" width="116" height="28" rx="8" fill="#0f172a" stroke="url(#btn-g)" stroke-width="1.2" />
+  <text x="896" y="28" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="0.6">VIEW REPO ↗</text>
 </svg>

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 354" width="960" height="354" role="img" aria-label="Tech Stack and CS Fundamentals">
+  <title>Hard Patel — Tech Stack &amp; CS Fundamentals</title>
+  <defs>
+    <pattern id="ts-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.85" fill="#1e293b" opacity="0.6" />
+    </pattern>
+    <linearGradient id="ts-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a14" />
+      <stop offset="100%" stop-color="#0b0f1f" />
+    </linearGradient>
+    <radialGradient id="ts-aura" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#070a14" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="959" height="353" rx="16" fill="url(#ts-bg)" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="1" width="958" height="352" rx="16" fill="url(#ts-dots)" />
+  <rect x="1" y="1" width="958" height="352" rx="16" fill="url(#ts-aura)" />
+  <!-- Row: LANGUAGES -->
+  <rect x="18" y="20" width="924" height="44" rx="11" fill="#0c192b" fill-opacity="0.55" stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1" />
+  <rect x="18" y="25" width="4" height="34" rx="2" fill="#38bdf8" />
+  <circle cx="38" cy="42.0" r="3.6" fill="#38bdf8" />
+  <text x="50" y="46.2" class="mono" font-size="11.5" font-weight="800" fill="#38bdf8" letter-spacing="1.05">LANGUAGES</text>
+  <rect x="194" y="27.0" width="66" height="30" rx="8.5" fill="#0c192b" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(204, 35.0)"><polygon points="7,0.8 12.6,4 12.6,10 7,13.2 1.4,10 1.4,4" fill="#38bdf8" fill-opacity="0.22" stroke="#38bdf8" stroke-width="1.2"/><text x="7" y="9.2" text-anchor="middle" font-size="6.2" font-weight="800" fill="#e0f2fe" font-family="ui-monospace,monospace">C+</text></g>
+  <text x="225" y="46.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">C++</text>
+  <rect x="268" y="27.0" width="105" height="30" rx="8.5" fill="#0c192b" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(278, 35.0)"><rect x="1" y="1" width="12" height="12" rx="2.5" fill="#3178c6"/><text x="7.4" y="10.2" text-anchor="middle" font-size="6.4" font-weight="800" fill="#fff" font-family="ui-monospace,monospace">TS</text></g>
+  <text x="299" y="46.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">TypeScript</text>
+  <rect x="381" y="27.0" width="105" height="30" rx="8.5" fill="#0c192b" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(391, 35.0)"><rect x="1" y="1" width="12" height="12" rx="2.5" fill="#f7df1e"/><text x="7.6" y="10.2" text-anchor="middle" font-size="6.4" font-weight="900" fill="#0f172a" font-family="ui-monospace,monospace">JS</text></g>
+  <text x="412" y="46.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">JavaScript</text>
+  <rect x="494" y="27.0" width="64" height="30" rx="8.5" fill="#0c192b" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(504, 35.0)"><ellipse cx="7" cy="3.5" rx="5" ry="2" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.2"/><path d="M2 3.5v7c0 1.1 2.24 2 5 2s5-.9 5-2v-7" fill="none" stroke="#38bdf8" stroke-width="1.2"/><path d="M2 7c0 1.1 2.24 2 5 2s5-.9 5-2" fill="none" stroke="#38bdf8" stroke-width="1.1"/></g>
+  <text x="525" y="46.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">SQL</text>
+  <rect x="566" y="27.0" width="69" height="30" rx="8.5" fill="#0c192b" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(576, 35.0)"><rect x="1" y="2" width="12" height="10" rx="2" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/><path d="M3.8 5.2l2.2 1.8-2.2 1.8M7 9.2h3.2" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="597" y="46.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Bash</text>
+  <!-- Row: FRAMEWORKS -->
+  <rect x="18" y="74" width="924" height="44" rx="11" fill="#18122b" fill-opacity="0.55" stroke="#a78bfa" stroke-opacity="0.24" stroke-width="1" />
+  <rect x="18" y="79" width="4" height="34" rx="2" fill="#a78bfa" />
+  <circle cx="38" cy="96.0" r="3.6" fill="#a78bfa" />
+  <text x="50" y="100.2" class="mono" font-size="11.5" font-weight="800" fill="#a78bfa" letter-spacing="1.05">FRAMEWORKS</text>
+  <rect x="194" y="81.0" width="86" height="30" rx="8.5" fill="#18122b" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(204, 89.0)"><polygon points="7,1 12.4,4.1 12.4,9.9 7,13 1.6,9.9 1.6,4.1" fill="#339933" fill-opacity="0.3" stroke="#4ade80" stroke-width="1.2"/><text x="7" y="9.3" text-anchor="middle" font-size="6.5" font-weight="800" fill="#dcfce7" font-family="ui-monospace,monospace">N</text></g>
+  <text x="225" y="100.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Node.js</text>
+  <rect x="288" y="81.0" width="104" height="30" rx="8.5" fill="#18122b" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(298, 89.0)"><text x="7" y="10.3" text-anchor="middle" font-size="8.6" font-weight="700" fill="#e9d5ff" font-family="ui-sans-serif,sans-serif">ex</text></g>
+  <text x="319" y="100.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Express.js</text>
+  <rect x="400" y="81.0" width="75" height="30" rx="8.5" fill="#18122b" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(410, 89.0)"><circle cx="7" cy="7" r="1.4" fill="#61dafb"/><ellipse cx="7" cy="7" rx="5.8" ry="2.2" fill="none" stroke="#61dafb" stroke-width="1"/><ellipse cx="7" cy="7" rx="5.8" ry="2.2" fill="none" stroke="#61dafb" stroke-width="1" transform="rotate(60 7 7)"/><ellipse cx="7" cy="7" rx="5.8" ry="2.2" fill="none" stroke="#61dafb" stroke-width="1" transform="rotate(120 7 7)"/></g>
+  <text x="431" y="100.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">React</text>
+  <rect x="483" y="81.0" width="67" height="30" rx="8.5" fill="#18122b" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(493, 89.0)"><path d="M12.5 2L7.3 12.4 2 2l5.2 1.6L12.5 2z" fill="#a78bfa" fill-opacity="0.3" stroke="#fbbf24" stroke-width="1.1" stroke-linejoin="round"/><path d="M8.5 1.8L6.2 7.2h2.2L6.8 11" fill="none" stroke="#fde047" stroke-width="1.2" stroke-linecap="round"/></g>
+  <text x="514" y="100.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Vite</text>
+  <rect x="558" y="81.0" width="112" height="30" rx="8.5" fill="#18122b" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(568, 89.0)"><path d="M7 3.5c-1.8 0-2.9.9-3.4 2.7.7-.9 1.5-1.2 2.4-1 .5.1.9.5 1.3.9.7.7 1.5 1.5 3.2 1.5 1.8 0 2.9-.9 3.4-2.7-.7.9-1.5 1.2-2.4 1-.5-.1-.9-.5-1.3-.9C9.5 4.3 8.7 3.5 7 3.5zM3.6 7.5C1.8 7.5.7 8.4.2 10.2c.7-.9 1.5-1.2 2.4-1 .5.1.9.5 1.3.9.7.7 1.5 1.5 3.2 1.5 1.8 0 2.9-.9 3.4-2.7-.7.9-1.5 1.2-2.4 1-.5-.1-.9-.5-1.3-.9-.7-.7-1.5-1.5-3.2-1.5z" fill="#38bdf8"/></g>
+  <text x="589" y="100.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Tailwind CSS</text>
+  <rect x="678" y="81.0" width="88" height="30" rx="8.5" fill="#18122b" stroke="#a78bfa" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(688, 89.0)"><circle cx="9.6" cy="4.2" r="2.2" fill="#e9d5ff"/><rect x="2.6" y="2" width="4.4" height="4.4" fill="#c4b5fd"/><path d="M7 7.6a2.7 2.7 0 1 0 0 5.4V7.6z" fill="#a78bfa"/></g>
+  <text x="709" y="100.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Radix UI</text>
+  <!-- Row: DATA &amp; REALTIME -->
+  <rect x="18" y="128" width="924" height="44" rx="11" fill="#0c201b" fill-opacity="0.55" stroke="#34d399" stroke-opacity="0.24" stroke-width="1" />
+  <rect x="18" y="133" width="4" height="34" rx="2" fill="#34d399" />
+  <circle cx="38" cy="150.0" r="3.6" fill="#34d399" />
+  <text x="50" y="154.2" class="mono" font-size="11.5" font-weight="800" fill="#34d399" letter-spacing="1.05">DATA &amp; REALTIME</text>
+  <rect x="194" y="135.0" width="90" height="30" rx="8.5" fill="#0c201b" stroke="#34d399" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(204, 143.0)"><path d="M7 1.2c2.2 2.6 3.5 5 3.5 7.4 0 2.1-1.3 3.7-3.5 4.5-2.2-.8-3.5-2.4-3.5-4.5C3.5 6.2 4.8 3.8 7 1.2z" fill="#10b981" fill-opacity="0.35" stroke="#34d399" stroke-width="1.2"/><line x1="7" y1="5" x2="7" y2="12.8" stroke="#6ee7b7" stroke-width="1"/></g>
+  <text x="225" y="154.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">MongoDB</text>
+  <rect x="292" y="135.0" width="95" height="30" rx="8.5" fill="#0c201b" stroke="#34d399" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(302, 143.0)"><path d="M2 10c1-4 3.5-6 5-6s4 2 5 6c-1.8-1-3.4-1.4-5-1.4S3.8 9 2 10z" fill="#fb7185" fill-opacity="0.3" stroke="#fb7185" stroke-width="1.2" stroke-linejoin="round"/><circle cx="7" cy="6.6" r="1.2" fill="#fecdd3"/></g>
+  <text x="323" y="154.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Mongoose</text>
+  <rect x="395" y="135.0" width="80" height="30" rx="8.5" fill="#0c201b" stroke="#34d399" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(405, 143.0)"><rect x="1.5" y="1.5" width="4.8" height="4.8" rx="1" fill="#34d399"/><rect x="7.7" y="1.5" width="4.8" height="4.8" rx="1" fill="#34d399" fill-opacity="0.55"/><rect x="1.5" y="7.7" width="4.8" height="4.8" rx="1" fill="#34d399" fill-opacity="0.55"/><rect x="7.7" y="7.7" width="4.8" height="4.8" rx="1" fill="#34d399" fill-opacity="0.85"/></g>
+  <text x="426" y="154.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">GridFS</text>
+  <rect x="483" y="135.0" width="96" height="30" rx="8.5" fill="#0c201b" stroke="#34d399" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(493, 143.0)"><circle cx="7" cy="7" r="5.5" fill="none" stroke="#34d399" stroke-width="1.3"/><path d="M8.8 3.8L5 7.4h2.5l-1 3.1 3.6-3.7H7.6l1.2-3z" fill="#6ee7b7"/></g>
+  <text x="514" y="154.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Socket.IO</text>
+  <rect x="587" y="135.0" width="93" height="30" rx="8.5" fill="#0c201b" stroke="#34d399" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(597, 143.0)"><path d="M2 5h10M9 2.5L12 5 9 7.5M12 9.5H2M5 7L2 9.5 5 12" fill="none" stroke="#34d399" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="618" y="154.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">REST API</text>
+  <rect x="688" y="135.0" width="65" height="30" rx="8.5" fill="#0c201b" stroke="#34d399" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(698, 143.0)"><path d="M7 1.3L11.8 3v4c0 2.9-2 4.7-4.8 5.8C4.2 11.7 2.2 9.9 2.2 7V3L7 1.3z" fill="#34d399" fill-opacity="0.22" stroke="#34d399" stroke-width="1.2" stroke-linejoin="round"/><path d="M5.2 7l1.3 1.3 2.6-2.7" fill="none" stroke="#6ee7b7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="719" y="154.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">JWT</text>
+  <!-- Row: SYSTEMS &amp; BUILD -->
+  <rect x="18" y="182" width="924" height="44" rx="11" fill="#1f180c" fill-opacity="0.55" stroke="#fbbf24" stroke-opacity="0.24" stroke-width="1" />
+  <rect x="18" y="187" width="4" height="34" rx="2" fill="#fbbf24" />
+  <circle cx="38" cy="204.0" r="3.6" fill="#fbbf24" />
+  <text x="50" y="208.2" class="mono" font-size="11.5" font-weight="800" fill="#fbbf24" letter-spacing="1.05">SYSTEMS &amp; BUILD</text>
+  <rect x="194" y="189.0" width="103" height="30" rx="8.5" fill="#1f180c" stroke="#fbbf24" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(204, 197.0)"><path d="M8 1.5L3 8h4l-1 4.5L11 6H7l1-4.5z" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" stroke-width="1.2" stroke-linejoin="round"/></g>
+  <text x="225" y="208.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Boost.Asio</text>
+  <rect x="305" y="189.0" width="70" height="30" rx="8.5" fill="#1f180c" stroke="#fbbf24" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(315, 197.0)"><circle cx="7" cy="7" r="2.2" fill="none" stroke="#fbbf24" stroke-width="1.3"/><path d="M7 1.3v1.6M7 11.1v1.6M1.3 7h1.6M11.1 7h1.6M2.9 2.9l1.2 1.2M9.9 9.9l1.2 1.2M11.1 2.9L9.9 4.1M4.1 9.9L2.9 11.1" stroke="#fbbf24" stroke-width="1.3" stroke-linecap="round"/></g>
+  <text x="336" y="208.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Make</text>
+  <rect x="383" y="189.0" width="68" height="30" rx="8.5" fill="#1f180c" stroke="#fbbf24" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(393, 197.0)"><rect x="1.3" y="1.3" width="3.3" height="3.3" fill="#f59e0b"/><rect x="5.4" y="1.3" width="3.3" height="3.3" fill="#f59e0b"/><rect x="9.4" y="1.3" width="3.3" height="3.3" fill="#f59e0b"/><rect x="5.4" y="5.4" width="3.3" height="3.3" fill="#fde68a"/><rect x="9.4" y="5.4" width="3.3" height="3.3" fill="#f59e0b"/><rect x="1.3" y="9.4" width="3.3" height="3.3" fill="#fde68a"/><rect x="5.4" y="9.4" width="3.3" height="3.3" fill="#fde68a"/><rect x="9.4" y="9.4" width="3.3" height="3.3" fill="#f59e0b"/></g>
+  <text x="414" y="208.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">pnpm</text>
+  <rect x="459" y="189.0" width="82" height="30" rx="8.5" fill="#1f180c" stroke="#fbbf24" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(469, 197.0)"><rect x="2.2" y="5.5" width="2" height="1.8" fill="#38bdf8"/><rect x="4.6" y="5.5" width="2" height="1.8" fill="#38bdf8"/><rect x="7" y="5.5" width="2" height="1.8" fill="#38bdf8"/><rect x="4.6" y="3.3" width="2" height="1.8" fill="#38bdf8"/><rect x="7" y="3.3" width="2" height="1.8" fill="#38bdf8"/><path d="M1.2 8h10.4c-.3 2.5-2.1 4-5.2 4-3 0-4.9-1.5-5.2-4z" fill="#fbbf24" fill-opacity="0.3" stroke="#fbbf24" stroke-width="1.1"/></g>
+  <text x="490" y="208.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Docker</text>
+  <rect x="549" y="189.0" width="80" height="30" rx="8.5" fill="#1f180c" stroke="#fbbf24" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(559, 197.0)"><path d="M7 2v7M4.3 4.7L7 2l2.7 2.7M2.2 9.5v2h9.6v-2" fill="none" stroke="#fbbf24" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="580" y="208.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Multer</text>
+  <rect x="637" y="189.0" width="80" height="30" rx="8.5" fill="#1f180c" stroke="#fbbf24" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(647, 197.0)"><polygon points="7,1.2 12.2,4.2 12.2,9.8 7,12.8 1.8,9.8 1.8,4.2" fill="#818cf8" fill-opacity="0.3" stroke="#fbbf24" stroke-width="1.2"/><polygon points="7,4.2 9.6,5.7 9.6,8.3 7,9.8 4.4,8.3 4.4,5.7" fill="#fbbf24"/></g>
+  <text x="668" y="208.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">ESLint</text>
+  <!-- Row: TOOLING -->
+  <rect x="18" y="236" width="924" height="44" rx="11" fill="#0b1d24" fill-opacity="0.55" stroke="#22d3ee" stroke-opacity="0.24" stroke-width="1" />
+  <rect x="18" y="241" width="4" height="34" rx="2" fill="#22d3ee" />
+  <circle cx="38" cy="258.0" r="3.6" fill="#22d3ee" />
+  <text x="50" y="262.2" class="mono" font-size="11.5" font-weight="800" fill="#22d3ee" letter-spacing="1.05">TOOLING</text>
+  <rect x="194" y="243.0" width="60" height="30" rx="8.5" fill="#0b1d24" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(204, 251.0)"><rect x="3" y="3" width="8" height="8" rx="1.6" transform="rotate(45 7 7)" fill="#f97316" fill-opacity="0.88"/><circle cx="7" cy="4.8" r="1" fill="#fff"/><circle cx="7" cy="9.2" r="1" fill="#fff"/><circle cx="9.2" cy="7" r="1" fill="#fff"/><path d="M7 4.8v4.4M7 5.8l2.2 1.2" stroke="#fff" stroke-width="0.9"/></g>
+  <text x="225" y="262.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Git</text>
+  <rect x="262" y="243.0" width="126" height="30" rx="8.5" fill="#0b1d24" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(272, 251.0)"><circle cx="7" cy="7" r="5.5" fill="#22d3ee" fill-opacity="0.2" stroke="#22d3ee" stroke-width="1.2"/><polygon points="5.7,4.4 10,7 5.7,9.6" fill="#67e8f9"/></g>
+  <text x="293" y="262.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">GitHub Actions</text>
+  <rect x="396" y="243.0" width="73" height="30" rx="8.5" fill="#0b1d24" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(406, 251.0)"><ellipse cx="7" cy="8.2" rx="3.8" ry="4.5" fill="#e2e8f0" fill-opacity="0.9"/><circle cx="7" cy="4.4" r="2.7" fill="#0f172a" stroke="#cbd5e1" stroke-width="0.9"/><circle cx="6.1" cy="4" r="0.6" fill="#fff"/><circle cx="7.9" cy="4" r="0.6" fill="#fff"/><polygon points="5.8,5.3 8.2,5.3 7,6.7" fill="#fbbf24"/></g>
+  <text x="427" y="262.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Linux</text>
+  <rect x="477" y="243.0" width="87" height="30" rx="8.5" fill="#0b1d24" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(487, 251.0)"><rect x="1.5" y="1.5" width="5" height="5" fill="#38bdf8"/><rect x="7.5" y="1.5" width="5" height="5" fill="#38bdf8"/><rect x="1.5" y="7.5" width="5" height="5" fill="#38bdf8"/><rect x="7.5" y="7.5" width="5" height="5" fill="#38bdf8"/></g>
+  <text x="508" y="262.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Windows</text>
+  <rect x="572" y="243.0" width="76" height="30" rx="8.5" fill="#0b1d24" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(582, 251.0)"><path d="M9.6 7.3c0-1.5 1.2-2.2 1.3-2.3-.7-1-1.8-1.2-2.2-1.2-.9-.1-1.8.6-2.3.6s-1.2-.6-2-.5c-1 0-2 .6-2.5 1.6-1.1 1.9-.3 4.7.8 6.2.5.8 1.2 1.6 2 1.6.8 0 1.1-.5 2.1-.5s1.2.5 2.1.5c.9 0 1.4-.8 1.9-1.5.6-.9.9-1.8.9-1.8-.1-.1-2.1-.8-2.1-2.7zM8.1 2.9c.4-.5.7-1.2.6-1.9-.6 0-1.4.4-1.8 1-.4.4-.7 1.1-.6 1.8.7.1 1.4-.3 1.8-.9z" fill="#e2e8f0"/></g>
+  <text x="603" y="262.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">macOS</text>
+  <rect x="656" y="243.0" width="87" height="30" rx="8.5" fill="#0b1d24" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(666, 251.0)"><path d="M10 1.6L4.5 6.8 2.2 5l-1 .8 2.3 1.9-2.3 1.9 1 .8 2.3-1.8L10 12.4l2.6-1.2V2.8L10 1.6zM9.8 4.4v5.2L6.4 7l3.4-2.6z" fill="#38bdf8"/></g>
+  <text x="687" y="262.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">VS Code</text>
+  <!-- Row: CS FUNDAMENTALS -->
+  <rect x="18" y="290" width="924" height="44" rx="11" fill="#211119" fill-opacity="0.55" stroke="#fb7185" stroke-opacity="0.24" stroke-width="1" />
+  <rect x="18" y="295" width="4" height="34" rx="2" fill="#fb7185" />
+  <circle cx="38" cy="312.0" r="3.6" fill="#fb7185" />
+  <text x="50" y="316.2" class="mono" font-size="11.5" font-weight="800" fill="#fb7185" letter-spacing="1.05">CS FUNDAMENTALS</text>
+  <rect x="194" y="297.0" width="64" height="30" rx="8.5" fill="#211119" stroke="#fb7185" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(204, 305.0)"><circle cx="3.2" cy="10.2" r="1.6" fill="#fb7185"/><circle cx="7" cy="3.2" r="1.6" fill="#fb7185"/><circle cx="10.8" cy="10.2" r="1.6" fill="#fb7185"/><path d="M4.2 8.9l2-4.2M9.8 8.9l-2-4.2M4.8 10.2h4.4" stroke="#fda4af" stroke-width="1.2"/></g>
+  <text x="225" y="316.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">DSA</text>
+  <rect x="266" y="297.0" width="57" height="30" rx="8.5" fill="#211119" stroke="#fb7185" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(276, 305.0)"><rect x="3" y="3" width="8" height="8" rx="1.5" fill="#fb7185" fill-opacity="0.22" stroke="#fb7185" stroke-width="1.2"/><rect x="5.3" y="5.3" width="3.4" height="3.4" fill="#fda4af"/><path d="M5 1v2M9 1v2M5 11v2M9 11v2M1 5h2M1 9h2M11 5h2M11 9h2" stroke="#fb7185" stroke-width="1.1"/></g>
+  <text x="297" y="316.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">OS</text>
+  <rect x="331" y="297.0" width="72" height="30" rx="8.5" fill="#211119" stroke="#fb7185" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(341, 305.0)"><ellipse cx="7" cy="3.5" rx="4.8" ry="1.9" fill="#fb7185" fill-opacity="0.28" stroke="#fb7185" stroke-width="1.2"/><path d="M2.2 3.5v7c0 1.05 2.15 1.9 4.8 1.9s4.8-.85 4.8-1.9v-7M2.2 7c0 1.05 2.15 1.9 4.8 1.9s4.8-.85 4.8-1.9" fill="none" stroke="#fb7185" stroke-width="1.2"/></g>
+  <text x="362" y="316.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">DBMS</text>
+  <rect x="411" y="297.0" width="57" height="30" rx="8.5" fill="#211119" stroke="#fb7185" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(421, 305.0)"><circle cx="7" cy="7" r="5.3" fill="none" stroke="#fb7185" stroke-width="1.2"/><ellipse cx="7" cy="7" rx="2.4" ry="5.3" fill="none" stroke="#fda4af" stroke-width="1"/><line x1="1.9" y1="5.4" x2="12.1" y2="5.4" stroke="#fda4af" stroke-width="1"/><line x1="1.9" y1="8.6" x2="12.1" y2="8.6" stroke="#fda4af" stroke-width="1"/></g>
+  <text x="442" y="316.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">CN</text>
+  <rect x="476" y="297.0" width="70" height="30" rx="8.5" fill="#211119" stroke="#fb7185" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(486, 305.0)"><polygon points="7,1.4 12,4.2 12,9.8 7,12.6 2,9.8 2,4.2" fill="#fb7185" fill-opacity="0.2" stroke="#fb7185" stroke-width="1.2"/><path d="M2 4.2L7 7l5-2.8M7 7v5.6" fill="none" stroke="#fda4af" stroke-width="1.1"/></g>
+  <text x="507" y="316.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">OOPs</text>
+  <rect x="554" y="297.0" width="130" height="30" rx="8.5" fill="#211119" stroke="#fb7185" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(564, 305.0)"><path d="M4.5 3.2L1.5 7l3 3.8M9.5 3.2l3 3.8-3 3.8M8 2.4L6 11.6" fill="none" stroke="#fb7185" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="585" y="316.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">Compiler Design</text>
+  <rect x="692" y="297.0" width="122" height="30" rx="8.5" fill="#211119" stroke="#fb7185" stroke-opacity="0.48" stroke-width="1" />
+  <g transform="translate(702, 305.0)"><rect x="1.8" y="1.8" width="4.4" height="3.2" rx="0.8" fill="#fb7185" fill-opacity="0.4" stroke="#fb7185" stroke-width="1"/><rect x="7.8" y="1.8" width="4.4" height="3.2" rx="0.8" fill="#fb7185" fill-opacity="0.4" stroke="#fb7185" stroke-width="1"/><rect x="4.5" y="9" width="5" height="3.2" rx="0.8" fill="#fda4af" fill-opacity="0.4" stroke="#fb7185" stroke-width="1"/><path d="M4 5v2.2h6V5M7 7.2V9" fill="none" stroke="#fda4af" stroke-width="1.1"/></g>
+  <text x="723" y="316.5" class="sans" font-size="12" font-weight="600" fill="#f1f5f9">System Design</text>
+</svg>
