@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 304" width="960" height="304" role="img" aria-label="Animated PatchWork CRDT collaborative editor sync architecture">
+  <title>PatchWork — Animated Architecture (Exact Code Flow)</title>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#1e293b" opacity="0.65" />
+    </pattern>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#100e09" />
+      <stop offset="100%" stop-color="#091416" />
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#fbbf24"/></marker>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#38bdf8"/></marker>
+    <marker id="arr-vio" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#a78bfa"/></marker>
+    <marker id="arr-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#34d399"/></marker>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace; }
+      @keyframes dashFlow { to { stroke-dashoffset: -24; } }
+      @keyframes pulse { 0%,100%{opacity:.45} 50%{opacity:1} }
+      .flow { stroke-dasharray: 6 6; animation: dashFlow 1.1s linear infinite; }
+      .flow-rev { stroke-dasharray: 6 6; animation: dashFlow 1.1s linear infinite reverse; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="303" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="1" width="958" height="302" rx="14" fill="url(#dots)" />
+
+  <!-- Header -->
+  <circle cx="26" cy="22" r="3.5" fill="#fbbf24" class="pulse" />
+  <text x="37" y="25.5" class="mono" font-size="10" font-weight="700" fill="#cbd5e1" letter-spacing="1.05">REAL CODE FLOW · <tspan fill="#fbbf24">PATCHWORK</tspan> HAND-ROLLED RGA CRDT EDITOR</text>
+  <text x="936" y="25.5" text-anchor="end" class="mono" font-size="9.8" fill="#64748b">TYPESCRIPT · WEBSOCKET · POSTGRES</text>
+
+  <!-- Group 1: BROWSER (OFFLINE-FIRST) -->
+  <rect x="24" y="46" width="268" height="222" rx="12" fill="#17130b" fill-opacity="0.72" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="6 4" />
+  <rect x="40" y="37" width="160" height="18" rx="9" fill="#1c160c" stroke="#fbbf24" stroke-opacity="0.75" />
+  <text x="120" y="49" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#fbbf24">BROWSER (OFFLINE-FIRST)</text>
+
+  <rect x="40" y="68" width="236" height="52" rx="8" fill="#1b160e" stroke="#fbbf24" stroke-opacity="0.48" />
+  <rect x="40" y="68" width="4" height="52" rx="2" fill="#fbbf24" />
+  <text x="160" y="88" text-anchor="middle" class="mono" font-size="10.9" font-weight="700" fill="#f8fafc">Next.js + CodeMirror 6</text>
+  <text x="160" y="103" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">Markdown · KaTeX · 14 langs · / cmds</text>
+
+  <line x1="158" y1="120" x2="158" y2="136" stroke="#fbbf24" stroke-width="1.7" class="flow" marker-end="url(#arr-gold)" />
+
+  <rect x="40" y="138" width="236" height="54" rx="8" fill="#141126" stroke="#a78bfa" stroke-opacity="0.52" />
+  <rect x="40" y="138" width="4" height="54" rx="2" fill="#a78bfa" />
+  <text x="160" y="158" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#f8fafc">CRDT Session  <tspan fill="#a78bfa" font-size="8.6">packages/crdt</tspan></text>
+  <text x="160" y="173" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">RGA sequence · Lamport IDs</text>
+  <text x="160" y="185" text-anchor="middle" class="mono" font-size="7.9" fill="#64748b">per-user undo · version vectors</text>
+
+  <line x1="158" y1="192" x2="158" y2="208" stroke="#38bdf8" stroke-width="1.7" class="flow" marker-end="url(#arr-sky)" />
+
+  <rect x="40" y="210" width="236" height="44" rx="8" fill="#101a28" stroke="#38bdf8" stroke-opacity="0.48" />
+  <rect x="40" y="210" width="4" height="44" rx="2" fill="#38bdf8" />
+  <text x="160" y="229" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#f8fafc">IndexedDB Outbox</text>
+  <text x="160" y="243" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">offline copy · retry unconfirmed ops</text>
+
+  <!-- Group 2: WS SYNC SERVER -->
+  <rect x="330" y="46" width="302" height="222" rx="12" fill="#131024" fill-opacity="0.7" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="6 4" />
+  <rect x="346" y="37" width="134" height="18" rx="9" fill="#18122e" stroke="#a78bfa" stroke-opacity="0.75" />
+  <text x="413" y="49" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#a78bfa">WS SYNC SERVER</text>
+
+  <rect x="348" y="68" width="266" height="54" rx="9" fill="#101a2a" stroke="#38bdf8" stroke-opacity="0.5" />
+  <rect x="348" y="68" width="4" height="54" rx="2" fill="#38bdf8" />
+  <text x="483" y="89" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">WebSocket Hub  <tspan fill="#38bdf8" font-size="8.8">server.ts</tspan></text>
+  <text x="483" y="105" text-anchor="middle" class="mono" font-size="8.3" fill="#94a3b8">vector diff sync · rate-limit.ts</text>
+
+  <rect x="348" y="138" width="266" height="56" rx="9" fill="#18122b" stroke="#a78bfa" stroke-opacity="0.55" />
+  <rect x="348" y="138" width="4" height="56" rx="2" fill="#a78bfa" />
+  <text x="483" y="159" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#f8fafc">Document Room  <tspan fill="#a78bfa" font-size="8.8">room.ts</tspan></text>
+  <text x="483" y="174" text-anchor="middle" class="mono" font-size="8.3" fill="#94a3b8">CRDT replica · store-then-broadcast</text>
+  <text x="483" y="186" text-anchor="middle" class="mono" font-size="7.9" fill="#64748b">reloads from DB on write failure</text>
+
+  <rect x="348" y="208" width="266" height="46" rx="9" fill="#1d180d" stroke="#fbbf24" stroke-opacity="0.48" />
+  <rect x="348" y="208" width="4" height="46" rx="2" fill="#fbbf24" />
+  <text x="483" y="227" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#fbbf24">Ephemeral Presence</text>
+  <text x="483" y="242" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">char-ID cursors · emoji reactions</text>
+
+  <!-- Group 3: POSTGRESQL -->
+  <rect x="670" y="46" width="266" height="222" rx="12" fill="#0b1a18" fill-opacity="0.72" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="6 4" />
+  <rect x="686" y="37" width="146" height="18" rx="9" fill="#0a201b" stroke="#34d399" stroke-opacity="0.75" />
+  <text x="759" y="49" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#34d399">POSTGRESQL (PRISMA)</text>
+
+  <rect x="688" y="76" width="230" height="72" rx="9" fill="#0d211d" stroke="#34d399" stroke-opacity="0.52" />
+  <rect x="688" y="76" width="4" height="72" rx="2" fill="#34d399" />
+  <text x="805" y="100" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#f8fafc">Op Append-Only Log</text>
+  <text x="805" y="116" text-anchor="middle" class="mono" font-size="8.4" fill="#94a3b8">prisma-store.ts · model Op</text>
+  <text x="805" y="130" text-anchor="middle" class="mono" font-size="8" fill="#64748b">replays missed ops on reconnect</text>
+
+  <rect x="688" y="168" width="230" height="74" rx="9" fill="#17122a" stroke="#fbbf24" stroke-opacity="0.5" />
+  <rect x="688" y="168" width="4" height="74" rx="2" fill="#fbbf24" />
+  <text x="805" y="192" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#f8fafc">Snapshot Checkpoints</text>
+  <text x="805" y="208" text-anchor="middle" class="mono" font-size="8.4" fill="#94a3b8">every ~500 ops / room close</text>
+  <text x="805" y="222" text-anchor="middle" class="mono" font-size="8" fill="#64748b">saved versions · diff &amp; replay</text>
+
+  <!-- Animated Edges -->
+  <path d="M 276 154 C 310 154, 310 96, 345 96" fill="none" stroke="#38bdf8" stroke-width="1.9" class="flow" marker-end="url(#arr-sky)" />
+  <path d="M 276 168 L 345 168" fill="none" stroke="#a78bfa" stroke-width="1.9" class="flow" marker-end="url(#arr-vio)" />
+  <path d="M 276 182 C 312 182, 312 231, 345 231" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-opacity="0.75" class="flow" marker-end="url(#arr-gold)" />
+
+  <line x1="481" y1="122" x2="481" y2="136" stroke="#a78bfa" stroke-width="1.8" class="flow" marker-end="url(#arr-vio)" />
+  <path d="M 614 156 C 652 156, 652 112, 685 112" fill="none" stroke="#34d399" stroke-width="2" class="flow" marker-end="url(#arr-mint)" />
+  <path d="M 614 176 C 652 176, 652 204, 685 204" fill="none" stroke="#fbbf24" stroke-width="1.9" class="flow-rev" marker-end="url(#arr-gold)" />
+
+  <!-- Moving Glowing Packets -->
+  <circle r="3.6" fill="#fbbf24" filter="url(#glow)"><animateMotion dur="1.0s" repeatCount="indefinite" path="M 158 120 L 158 138"/></circle>
+  <circle r="3.8" fill="#38bdf8" filter="url(#glow)"><animateMotion dur="1.4s" repeatCount="indefinite" path="M 276 154 C 310 154, 310 96, 348 96"/></circle>
+  <circle r="3.8" fill="#a78bfa" filter="url(#glow)"><animateMotion dur="1.1s" begin="0.3s" repeatCount="indefinite" path="M 276 168 L 348 168"/></circle>
+  <circle r="3.4" fill="#fbbf24" filter="url(#glow)"><animateMotion dur="1.3s" begin="0.6s" repeatCount="indefinite" path="M 276 182 C 312 182, 312 231, 348 231"/></circle>
+  <circle r="4" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.4s" repeatCount="indefinite" path="M 614 156 C 652 156, 652 112, 688 112"/></circle>
+  <circle r="3.8" fill="#fbbf24" filter="url(#glow)"><animateMotion dur="1.5s" begin="0.5s" repeatCount="indefinite" path="M 688 204 C 652 204, 652 176, 614 176"/></circle>
+
+  <text x="24" y="289" class="mono" font-size="9.5" fill="#94a3b8">
+    <tspan fill="#a78bfa">●</tspan> Zero-Dep RGA CRDT    <tspan fill="#38bdf8">●</tspan> Offline Outbox &amp; WS Sync    <tspan fill="#fbbf24">●</tspan> Presence &amp; Snapshots    <tspan fill="#34d399">●</tspan> Append-Only Op Log
+  </text>
+  <text x="936" y="289" text-anchor="end" class="mono" font-size="9.5" fill="#64748b">HP-69/PatchWork</text>
+</svg>

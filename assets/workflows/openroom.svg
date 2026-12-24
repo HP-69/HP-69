@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 304" width="960" height="304" role="img" aria-label="Animated OpenRoom peer-to-peer WebRTC mesh video calling architecture">
+  <title>OpenRoom — Animated Architecture (Exact Code Flow)</title>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#1e293b" opacity="0.65" />
+    </pattern>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071018" />
+      <stop offset="100%" stop-color="#0d0f20" />
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#22d3ee"/></marker>
+    <marker id="arr-cyan-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 1.5L1.5 5 10 8.5z" fill="#22d3ee"/></marker>
+    <marker id="arr-vio" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#a78bfa"/></marker>
+    <marker id="arr-vio-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 1.5L1.5 5 10 8.5z" fill="#a78bfa"/></marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#fbbf24"/></marker>
+    <marker id="arr-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#34d399"/></marker>
+    <marker id="arr-mint-l" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M10 1.5L1.5 5 10 8.5z" fill="#34d399"/></marker>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace; }
+      @keyframes dashFlow { to { stroke-dashoffset: -24; } }
+      @keyframes pulse { 0%,100%{opacity:.45} 50%{opacity:1} }
+      .flow { stroke-dasharray: 6 6; animation: dashFlow 1.1s linear infinite; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="303" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="1" width="958" height="302" rx="14" fill="url(#dots)" />
+
+  <!-- Header -->
+  <circle cx="26" cy="22" r="3.5" fill="#22d3ee" class="pulse" />
+  <text x="37" y="25.5" class="mono" font-size="10" font-weight="700" fill="#cbd5e1" letter-spacing="1.05">REAL CODE FLOW · <tspan fill="#22d3ee">OPENROOM</tspan> ZERO-SIGNUP P2P WEBRTC MESH</text>
+  <text x="936" y="25.5" text-anchor="end" class="mono" font-size="9.8" fill="#64748b">REACT 19 · SOCKET.IO · WEBRTC</text>
+
+  <!-- Group 1: PEER A -->
+  <rect x="24" y="46" width="234" height="174" rx="12" fill="#091922" fill-opacity="0.72" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="6 4" />
+  <rect x="40" y="37" width="120" height="18" rx="9" fill="#081e29" stroke="#22d3ee" stroke-opacity="0.75" />
+  <text x="100" y="49" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#22d3ee">PEER A (BROWSER)</text>
+
+  <rect x="40" y="68" width="202" height="58" rx="9" fill="#0c1f2b" stroke="#22d3ee" stroke-opacity="0.48" />
+  <rect x="40" y="68" width="4" height="58" rx="2" fill="#22d3ee" />
+  <text x="143" y="89" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#f8fafc">React 19 + Vite</text>
+  <text x="143" y="104" text-anchor="middle" class="mono" font-size="8.4" fill="#94a3b8">useWebRTC · useSpeaking</text>
+  <text x="143" y="117" text-anchor="middle" class="mono" font-size="8.1" fill="#64748b">useShortcuts (M/V/H/C/P)</text>
+
+  <rect x="40" y="140" width="202" height="62" rx="9" fill="#0d211d" stroke="#34d399" stroke-opacity="0.48" />
+  <rect x="40" y="140" width="4" height="62" rx="2" fill="#34d399" />
+  <text x="143" y="162" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">Local Media &amp; Chat</text>
+  <text x="143" y="177" text-anchor="middle" class="mono" font-size="8.3" fill="#94a3b8">mic · cam · screen share</text>
+  <text x="143" y="191" text-anchor="middle" class="mono" font-size="8.1" fill="#64748b">sender.replaceTrack()</text>
+
+  <!-- Group 2: SIGNALING SERVER -->
+  <rect x="306" y="46" width="348" height="174" rx="12" fill="#141026" fill-opacity="0.7" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="6 4" />
+  <rect x="322" y="37" width="150" height="18" rx="9" fill="#18122e" stroke="#a78bfa" stroke-opacity="0.75" />
+  <text x="397" y="49" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#a78bfa">SIGNALING SERVER</text>
+
+  <rect x="324" y="64" width="312" height="42" rx="8" fill="#111a2c" stroke="#22d3ee" stroke-opacity="0.5" />
+  <rect x="324" y="64" width="4" height="42" rx="2" fill="#22d3ee" />
+  <text x="482" y="82" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#f8fafc">Express 5 REST  <tspan fill="#22d3ee" font-size="8.6">app.ts</tspan></text>
+  <text x="482" y="96" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">POST /api/rooms · GET /api/rooms/:id · /health</text>
+
+  <rect x="324" y="116" width="312" height="48" rx="8" fill="#17122a" stroke="#a78bfa" stroke-opacity="0.55" />
+  <rect x="324" y="116" width="4" height="48" rx="2" fill="#a78bfa" />
+  <text x="482" y="136" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">Socket.IO Relay  <tspan fill="#a78bfa" font-size="8.6">index.ts</tspan></text>
+  <text x="482" y="151" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">join-room · offer · answer · ice-candidate · chat</text>
+
+  <rect x="324" y="174" width="312" height="36" rx="8" fill="#1c150c" stroke="#fbbf24" stroke-opacity="0.5" />
+  <rect x="324" y="174" width="4" height="36" rx="2" fill="#fbbf24" />
+  <text x="482" y="191" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#fbbf24">Memory Rooms  <tspan fill="#94a3b8" font-size="8.2" font-weight="400">rooms.ts · 6-char · cap 8 · 5m TTL</tspan></text>
+  <text x="482" y="203" text-anchor="middle" class="mono" font-size="7.6" fill="#64748b">no database · no login · auto-cleanup when empty</text>
+
+  <!-- Group 3: PEER B -->
+  <rect x="702" y="46" width="234" height="174" rx="12" fill="#091922" fill-opacity="0.72" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="6 4" />
+  <rect x="718" y="37" width="120" height="18" rx="9" fill="#081e29" stroke="#22d3ee" stroke-opacity="0.75" />
+  <text x="778" y="49" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#22d3ee">PEER B (BROWSER)</text>
+
+  <rect x="718" y="68" width="202" height="58" rx="9" fill="#0c1f2b" stroke="#22d3ee" stroke-opacity="0.48" />
+  <rect x="718" y="68" width="4" height="58" rx="2" fill="#22d3ee" />
+  <text x="821" y="89" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#f8fafc">React 19 + Vite</text>
+  <text x="821" y="104" text-anchor="middle" class="mono" font-size="8.4" fill="#94a3b8">auto-reconnect · invite link</text>
+  <text x="821" y="117" text-anchor="middle" class="mono" font-size="8.1" fill="#64748b">presenter spotlight</text>
+
+  <rect x="718" y="140" width="202" height="62" rx="9" fill="#0d211d" stroke="#34d399" stroke-opacity="0.48" />
+  <rect x="718" y="140" width="4" height="62" rx="2" fill="#34d399" />
+  <text x="821" y="162" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">Remote Media &amp; Chat</text>
+  <text x="821" y="177" text-anchor="middle" class="mono" font-size="8.3" fill="#94a3b8">audio · video · screen</text>
+  <text x="821" y="191" text-anchor="middle" class="mono" font-size="8.1" fill="#64748b">active speaker highlight</text>
+
+  <!-- Signaling Connectors (strictly accurate) -->
+  <path d="M 242 85 L 321 85" fill="none" stroke="#22d3ee" stroke-width="1.8" class="flow" marker-end="url(#arr-cyan)" />
+  <path d="M 639 85 L 718 85" fill="none" stroke="#22d3ee" stroke-width="1.8" class="flow" marker-start="url(#arr-cyan-l)" />
+  <path d="M 242 140 C 280 140, 280 140, 321 140" fill="none" stroke="#a78bfa" stroke-width="1.9" class="flow" marker-start="url(#arr-vio-l)" marker-end="url(#arr-vio)" />
+  <path d="M 639 140 L 715 140" fill="none" stroke="#a78bfa" stroke-width="1.9" class="flow" marker-start="url(#arr-vio-l)" marker-end="url(#arr-vio)" />
+  <line x1="480" y1="164" x2="480" y2="173" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#arr-gold)" />
+
+  <!-- Direct P2P WebRTC Mesh Channel -->
+  <path d="M 143 202 L 143 246 C 143 256, 151 258, 162 258 L 798 258 C 810 258, 818 256, 818 246 L 818 206" fill="none" stroke="#34d399" stroke-width="2.4" class="flow" marker-start="url(#arr-mint-l)" marker-end="url(#arr-mint)" />
+  <rect x="330" y="245" width="300" height="24" rx="12" fill="#091f1c" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.2" />
+  <text x="480" y="260.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#34d399">DIRECT P2P WEBRTC MESH · ZERO SERVER MEDIA</text>
+
+  <!-- Moving Glowing Packets -->
+  <circle r="3.6" fill="#22d3ee" filter="url(#glow)"><animateMotion dur="1.2s" repeatCount="indefinite" path="M 242 85 L 324 85"/></circle>
+  <circle r="3.6" fill="#22d3ee" filter="url(#glow)"><animateMotion dur="1.2s" begin="0.4s" repeatCount="indefinite" path="M 718 85 L 636 85"/></circle>
+  <circle r="3.8" fill="#a78bfa" filter="url(#glow)"><animateMotion dur="1.1s" begin="0.2s" repeatCount="indefinite" path="M 242 140 L 324 140"/></circle>
+  <circle r="3.8" fill="#a78bfa" filter="url(#glow)"><animateMotion dur="1.1s" begin="0.6s" repeatCount="indefinite" path="M 636 140 L 718 140"/></circle>
+  <circle r="4.2" fill="#34d399" filter="url(#glow)"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 143 202 L 143 246 C 143 256, 151 258, 162 258 L 798 258 C 810 258, 818 256, 818 246 L 818 202"/></circle>
+  <circle r="4.2" fill="#22d3ee" filter="url(#glow)"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" path="M 818 202 L 818 246 C 818 256, 810 258, 798 258 L 162 258 C 151 258, 143 256, 143 246 L 143 202"/></circle>
+
+  <text x="24" y="289" class="mono" font-size="9.5" fill="#94a3b8">
+    <tspan fill="#22d3ee">●</tspan> Express 5 Room REST    <tspan fill="#a78bfa">●</tspan> Socket.IO SDP / ICE Relay    <tspan fill="#fbbf24">●</tspan> Ephemeral Memory Store    <tspan fill="#34d399">●</tspan> Peer-to-Peer Audio / Video / Screen
+  </text>
+  <text x="936" y="289" text-anchor="end" class="mono" font-size="9.5" fill="#64748b">HP-69/OpenRoom</text>
+</svg>

@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 304" width="960" height="304" role="img" aria-label="Animated RoundOne real-time AI voice interviewer architecture">
+  <title>RoundOne — Animated Architecture (Exact Code Flow)</title>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#1e293b" opacity="0.65" />
+    </pattern>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120914" />
+      <stop offset="100%" stop-color="#0f0c1d" />
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="b" />
+      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#fb7185"/></marker>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#fbbf24"/></marker>
+    <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#38bdf8"/></marker>
+    <marker id="arr-vio" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#a78bfa"/></marker>
+    <marker id="arr-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1.5L8.5 5 0 8.5z" fill="#34d399"/></marker>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace; }
+      @keyframes dashFlow { to { stroke-dashoffset: -24; } }
+      @keyframes pulse { 0%,100%{opacity:.45} 50%{opacity:1} }
+      .flow { stroke-dasharray: 6 6; animation: dashFlow 1.1s linear infinite; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="303" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.2" />
+  <rect x="1" y="1" width="958" height="302" rx="14" fill="url(#dots)" />
+
+  <!-- Header -->
+  <circle cx="26" cy="22" r="3.5" fill="#fb7185" class="pulse" />
+  <text x="37" y="25.5" class="mono" font-size="10" font-weight="700" fill="#cbd5e1" letter-spacing="1.05">REAL CODE FLOW · <tspan fill="#fb7185">ROUNDONE</tspan> VOICE INTERVIEWER &amp; RUBRIC ENGINE</text>
+  <text x="936" y="25.5" text-anchor="end" class="mono" font-size="9.8" fill="#64748b">NEXT.JS 16 · WEBRTC · LANGGRAPH</text>
+
+  <!-- Group 1: BROWSER & VOICE -->
+  <rect x="24" y="46" width="212" height="222" rx="12" fill="#1b0e18" fill-opacity="0.72" stroke="#fb7185" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="6 4" />
+  <rect x="40" y="37" width="128" height="18" rx="9" fill="#21101c" stroke="#fb7185" stroke-opacity="0.75" />
+  <text x="104" y="49" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#fb7185">BROWSER &amp; VOICE</text>
+
+  <rect x="40" y="68" width="180" height="50" rx="8" fill="#20121c" stroke="#fb7185" stroke-opacity="0.48" />
+  <rect x="40" y="68" width="4" height="50" rx="2" fill="#fb7185" />
+  <text x="132" y="88" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">App Router UI</text>
+  <text x="132" y="103" text-anchor="middle" class="mono" font-size="8.4" fill="#94a3b8">/interview · /report · /history</text>
+
+  <rect x="40" y="132" width="180" height="54" rx="8" fill="#111926" stroke="#38bdf8" stroke-opacity="0.48" />
+  <rect x="40" y="132" width="4" height="54" rx="2" fill="#38bdf8" />
+  <text x="132" y="153" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#f8fafc">AudioWorklet + STT</text>
+  <text x="132" y="168" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">pcm-worklet.js · 100ms PCM</text>
+  <text x="132" y="179" text-anchor="middle" class="mono" font-size="7.9" fill="#64748b">backlog queue · zero clipped words</text>
+
+  <rect x="40" y="200" width="180" height="52" rx="8" fill="#141126" stroke="#a78bfa" stroke-opacity="0.5" />
+  <rect x="40" y="200" width="4" height="52" rx="2" fill="#a78bfa" />
+  <text x="132" y="220" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#f8fafc">RealtimeCall</text>
+  <text x="132" y="235" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">WebRTC audio · SDP offer</text>
+  <text x="132" y="246" text-anchor="middle" class="mono" font-size="7.9" fill="#64748b">AudioContext level meters</text>
+
+  <!-- Group 2: NEXT.JS ENGINE -->
+  <rect x="268" y="46" width="420" height="222" rx="12" fill="#141024" fill-opacity="0.68" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="6 4" />
+  <rect x="284" y="37" width="144" height="18" rx="9" fill="#18122e" stroke="#a78bfa" stroke-opacity="0.75" />
+  <text x="356" y="49" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#a78bfa">NEXT.JS 16 ENGINE</text>
+
+  <!-- Proxy & API -->
+  <rect x="286" y="68" width="174" height="56" rx="9" fill="#17142c" stroke="#38bdf8" stroke-opacity="0.5" />
+  <rect x="286" y="68" width="4" height="56" rx="2" fill="#38bdf8" />
+  <text x="375" y="89" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">Proxy &amp; Thin APIs</text>
+  <text x="375" y="104" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">src/proxy.ts · /api/*</text>
+  <text x="375" y="116" text-anchor="middle" class="mono" font-size="7.9" fill="#64748b">CSP nonce · cookie · rate limit</text>
+
+  <!-- LangGraph StateGraph -->
+  <rect x="488" y="68" width="184" height="72" rx="9" fill="#1b1424" stroke="#fbbf24" stroke-opacity="0.55" />
+  <rect x="488" y="68" width="4" height="72" rx="2" fill="#fbbf24" />
+  <text x="582" y="90" text-anchor="middle" class="mono" font-size="11.2" font-weight="700" fill="#fbbf24">LangGraph StateGraph</text>
+  <text x="582" y="106" text-anchor="middle" class="mono" font-size="8.3" fill="#94a3b8">role · plan · eval · report</text>
+  <text x="582" y="119" text-anchor="middle" class="mono" font-size="8.1" fill="#f8fafc">3-rung depth ladder</text>
+  <text x="582" y="131" text-anchor="middle" class="mono" font-size="7.8" fill="#64748b">1 LLM call/turn · after() prefetch</text>
+
+  <!-- Live Conductor -->
+  <rect x="286" y="170" width="174" height="68" rx="9" fill="#1a1228" stroke="#fb7185" stroke-opacity="0.52" />
+  <rect x="286" y="170" width="4" height="68" rx="2" fill="#fb7185" />
+  <text x="375" y="193" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">Live Conductor</text>
+  <text x="375" y="209" text-anchor="middle" class="mono" font-size="8.3" fill="#94a3b8">conductor.ts · liveCalls.ts</text>
+  <text x="375" y="222" text-anchor="middle" class="mono" font-size="8" fill="#64748b">sideband WSS · turn judge</text>
+
+  <!-- LLM & Server Ports -->
+  <rect x="488" y="170" width="184" height="68" rx="9" fill="#18150d" stroke="#34d399" stroke-opacity="0.52" />
+  <rect x="488" y="170" width="4" height="68" rx="2" fill="#34d399" />
+  <text x="582" y="193" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#f8fafc">LLM &amp; Server Ports</text>
+  <text x="582" y="209" text-anchor="middle" class="mono" font-size="8.3" fill="#94a3b8">Gemini → Groq (60s CD)</text>
+  <text x="582" y="222" text-anchor="middle" class="mono" font-size="8" fill="#64748b">db · speech · realtime · GitHub</text>
+
+  <!-- Group 3: EXTERNAL & DB -->
+  <rect x="720" y="46" width="216" height="222" rx="12" fill="#0d1a19" fill-opacity="0.7" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="6 4" />
+  <rect x="736" y="37" width="146" height="18" rx="9" fill="#0b201c" stroke="#34d399" stroke-opacity="0.75" />
+  <text x="809" y="49" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#34d399">EXTERNAL AI &amp; DB</text>
+
+  <rect x="736" y="68" width="184" height="52" rx="8" fill="#18140d" stroke="#fbbf24" stroke-opacity="0.5" />
+  <rect x="736" y="68" width="4" height="52" rx="2" fill="#fbbf24" />
+  <text x="830" y="89" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#f8fafc">Gemini + Groq</text>
+  <text x="830" y="104" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">rubric eval · report synthesis</text>
+
+  <rect x="736" y="132" width="184" height="52" rx="8" fill="#101a28" stroke="#38bdf8" stroke-opacity="0.5" />
+  <rect x="736" y="132" width="4" height="52" rx="2" fill="#38bdf8" />
+  <text x="830" y="153" text-anchor="middle" class="mono" font-size="10.6" font-weight="700" fill="#f8fafc">OpenAI &amp; Deepgram</text>
+  <text x="830" y="168" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">Realtime WebRTC · Nova-3 STT</text>
+
+  <rect x="736" y="196" width="184" height="56" rx="8" fill="#0d211d" stroke="#34d399" stroke-opacity="0.5" />
+  <rect x="736" y="196" width="4" height="56" rx="2" fill="#34d399" />
+  <text x="830" y="217" text-anchor="middle" class="mono" font-size="10.8" font-weight="700" fill="#f8fafc">PostgreSQL + GitHub</text>
+  <text x="830" y="232" text-anchor="middle" class="mono" font-size="8.2" fill="#94a3b8">Prisma 7 tx · repos &amp; READMEs</text>
+
+  <!-- Animated Edges -->
+  <path d="M 220 93 L 283 93" fill="none" stroke="#fb7185" stroke-width="1.9" class="flow" marker-end="url(#arr-rose)" />
+  <path d="M 220 158 C 254 158, 254 108, 283 108" fill="none" stroke="#38bdf8" stroke-width="1.7" class="flow" marker-end="url(#arr-sky)" />
+  <path d="M 220 226 L 283 212" fill="none" stroke="#a78bfa" stroke-width="1.9" class="flow" marker-end="url(#arr-vio)" />
+
+  <path d="M 460 96 L 485 96" fill="none" stroke="#fbbf24" stroke-width="1.9" class="flow" marker-end="url(#arr-gold)" />
+  <path d="M 375 124 L 375 167" fill="none" stroke="#fb7185" stroke-width="1.6" class="flow" marker-end="url(#arr-rose)" />
+  <path d="M 582 140 L 582 167" fill="none" stroke="#34d399" stroke-width="1.8" class="flow" marker-end="url(#arr-mint)" />
+  <path d="M 460 204 L 485 204" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-opacity="0.7" class="flow" marker-end="url(#arr-vio)" />
+
+  <path d="M 672 192 C 704 192, 704 94, 733 94" fill="none" stroke="#fbbf24" stroke-width="1.9" class="flow" marker-end="url(#arr-gold)" />
+  <path d="M 672 206 C 702 206, 702 158, 733 158" fill="none" stroke="#38bdf8" stroke-width="1.7" class="flow" marker-end="url(#arr-sky)" />
+  <path d="M 672 222 L 733 222" fill="none" stroke="#34d399" stroke-width="1.9" class="flow" marker-end="url(#arr-mint)" />
+
+  <!-- Moving Glowing Data Packets -->
+  <circle r="3.8" fill="#fb7185" filter="url(#glow)"><animateMotion dur="1.1s" repeatCount="indefinite" path="M 220 93 L 286 93"/></circle>
+  <circle r="3.6" fill="#a78bfa" filter="url(#glow)"><animateMotion dur="1.2s" begin="0.4s" repeatCount="indefinite" path="M 220 226 L 286 212"/></circle>
+  <circle r="3.8" fill="#fbbf24" filter="url(#glow)"><animateMotion dur="1.0s" repeatCount="indefinite" path="M 460 96 L 488 96"/></circle>
+  <circle r="3.5" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.0s" begin="0.3s" repeatCount="indefinite" path="M 582 140 L 582 170"/></circle>
+  <circle r="3.8" fill="#fbbf24" filter="url(#glow)"><animateMotion dur="1.5s" repeatCount="indefinite" path="M 672 192 C 704 192, 704 94, 736 94"/></circle>
+  <circle r="3.5" fill="#38bdf8" filter="url(#glow)"><animateMotion dur="1.3s" begin="0.5s" repeatCount="indefinite" path="M 672 206 C 702 206, 702 158, 736 158"/></circle>
+  <circle r="3.8" fill="#34d399" filter="url(#glow)"><animateMotion dur="1.1s" begin="0.2s" repeatCount="indefinite" path="M 672 222 L 736 222"/></circle>
+
+  <text x="24" y="289" class="mono" font-size="9.5" fill="#94a3b8">
+    <tspan fill="#fb7185">●</tspan> WebRTC &amp; Conductor    <tspan fill="#38bdf8">●</tspan> Deepgram 30s Token STT    <tspan fill="#fbbf24">●</tspan> LangGraph + Gemini/Groq    <tspan fill="#34d399">●</tspan> Prisma 7 &amp; GitHub Context
+  </text>
+  <text x="936" y="289" text-anchor="end" class="mono" font-size="9.5" fill="#64748b">HP-69/RoundOne</text>
+</svg>

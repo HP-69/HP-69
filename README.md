@@ -55,6 +55,31 @@
   <img src="assets/header-02-projects.svg" alt="02 Projects & Animated Workflows" width="100%" />
 </p>
 
+<!-- P4: ROUNDONE -->
+<p align="center">
+  <a href="https://github.com/HP-69/RoundOne">
+    <img src="assets/projects/p4-header.svg" alt="RoundOne — Real-Time AI Voice Interviewer" width="100%" />
+  </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js_16-0f172a?style=flat-square&logo=nextdotjs&logoColor=f8fafc" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/LangGraph-0f172a?style=flat-square&logo=langchain&logoColor=a78bfa" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/OpenAI_Realtime-0f172a?style=flat-square&logo=webrtc&logoColor=fb7185" alt="OpenAI Realtime WebRTC" />
+  <img src="https://img.shields.io/badge/Deepgram-0f172a?style=flat-square&logo=deepgram&logoColor=38bdf8" alt="Deepgram Nova-3" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=34d399" alt="PostgreSQL" />
+</p>
+
+<p align="center">
+  <img src="assets/workflows/roundone.svg" alt="RoundOne Real Code Flow" width="100%" />
+</p>
+
+- Real-time AI voice interviewer combining **OpenAI Realtime WebRTC** calls (with a server-side sideband conductor), **Deepgram Nova-3** streaming STT via 30s server-minted tokens, and **GitHub** repo/README context ingestion.
+- Powered by a **LangGraph `StateGraph`** with a 3-rung adaptive depth ladder, single-call turn evaluation with **Gemini → Groq** failover, verbatim quote verification (`locateQuote()`), and **PostgreSQL + Prisma 7** optimistic transactions.
+
+<br />
+
 <!-- P1: STREAMLOG -->
 <p align="center">
   <a href="https://github.com/HP-69/StreamLog">
@@ -78,26 +103,53 @@
 
 <br />
 
-<!-- P2: NANODB -->
+<!-- P5: OPENROOM -->
 <p align="center">
-  <a href="https://github.com/HP-69/NanoDB">
-    <img src="assets/projects/p2-header.svg" alt="NanoDB — Relational Database Engine in TypeScript" width="100%" />
+  <a href="https://github.com/HP-69/OpenRoom">
+    <img src="assets/projects/p5-header.svg" alt="OpenRoom — Peer-to-Peer Video & Voice Calling" width="100%" />
+  </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/React_19-0f172a?style=flat-square&logo=react&logoColor=61dafb" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=a78bfa" alt="Vite" />
+  <img src="https://img.shields.io/badge/Express_5-0f172a?style=flat-square&logo=express&logoColor=f8fafc" alt="Express 5" />
+  <img src="https://img.shields.io/badge/Socket.IO-0f172a?style=flat-square&logo=socketdotio&logoColor=f8fafc" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/WebRTC-0f172a?style=flat-square&logo=webrtc&logoColor=34d399" alt="WebRTC" />
+</p>
+
+<p align="center">
+  <img src="assets/workflows/openroom.svg" alt="OpenRoom Real Code Flow" width="100%" />
+</p>
+
+- Zero-signup Zoom-style group video & voice calling app with **screen sharing**, live room chat, raised hands, emoji reactions, active-speaker highlight, and automatic reconnect.
+- **Express 5** manages 6-char in-memory rooms (cap 8, 5m empty TTL) and **Socket.IO** relays WebRTC handshakes while audio, video, and screen tracks flow directly **peer-to-peer** using `sender.replaceTrack()`.
+
+<br />
+
+<!-- P6: PATCHWORK -->
+<p align="center">
+  <a href="https://github.com/HP-69/PatchWork">
+    <img src="assets/projects/p6-header.svg" alt="PatchWork — CRDT Collaborative Markdown & Code Editor" width="100%" />
   </a>
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js_22%2B-0f172a?style=flat-square&logo=nodedotjs&logoColor=5fa04e" alt="Node.js 22+" />
-  <img src="https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjBhNWZhIiBzdHJva2Utd2lkdGg9IjIuMiI+PGVsbGlwc2UgY3g9IjEyIiBjeT0iNS41IiByeD0iOCIgcnk9IjMiLz48cGF0aCBkPSJNNCA1LjV2MTNjMCAxLjY2IDMuNTggMyA4IDNzOC0xLjM0IDgtM3YtMTNNNCAxMmMwIDEuNjYgMy41OCAzIDggM3M4LTEuMzQgOC0zIi8+PC9zdmc%2B" alt="SQL" />
-  <img src="https://img.shields.io/badge/Zero_Deps-0f172a?style=flat-square&logo=typescript&logoColor=fb7185" alt="Zero Dependencies" />
+  <img src="https://img.shields.io/badge/Next.js_16-0f172a?style=flat-square&logo=nextdotjs&logoColor=f8fafc" alt="Next.js 16" />
+  <img src="https://img.shields.io/badge/CodeMirror_6-0f172a?style=flat-square&logo=codemirror&logoColor=fbbf24" alt="CodeMirror 6" />
+  <img src="https://img.shields.io/badge/WebSocket-0f172a?style=flat-square&logo=socketdotio&logoColor=38bdf8" alt="WebSocket" />
+  <img src="https://img.shields.io/badge/Prisma-0f172a?style=flat-square&logo=prisma&logoColor=a78bfa" alt="Prisma" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=34d399" alt="PostgreSQL" />
 </p>
 
 <p align="center">
-  <img src="assets/workflows/nanodb.svg" alt="NanoDB Layered Architecture Flow" width="100%" />
+  <img src="assets/workflows/patchwork.svg" alt="PatchWork Real Code Flow" width="100%" />
 </p>
 
-- SQLite-style relational database written from scratch in **TypeScript** with **zero runtime dependencies**, organized into 7 strict layers (`repl`, `sql`, `exec`, `catalog`, `btree`, `storage`, `txn`).
-- Stores tables and secondary indexes inside a single **`MINIDB01`** file using **4 KB paged B+ trees**, cost-aware `EXPLAIN` planning, before-image rollbacks, and **CRC-32 + fsync WAL** crash recovery.
+- Real-time collaborative Markdown & code editor powered by a **hand-rolled RGA sequence CRDT** in zero-dependency TypeScript (`packages/crdt`) with Lamport IDs, per-user undo/redo, live cursors, and KaTeX/14-language preview.
+- Full offline editing via an **IndexedDB outbox** and version-vector **WebSocket sync** (`store-then-broadcast`) backed by an append-only **PostgreSQL `Op` log** and **Snapshot checkpoints**.
 
 <br />
 
@@ -123,6 +175,29 @@
 
 - Full-stack real-time chat platform featuring **E2EE private rooms**, offline message queueing (**LocalForage**), 24h statuses, and per-person read receipts.
 - Backed by **Express 5 REST routes**, a **Socket.IO gateway** (`gateway.js`, `hub.js`), a background **sweeper job** for expired statuses and empty rooms, **Mongoose**, and **GridFS** chunked media uploads.
+
+<br />
+
+<!-- P2: NANODB -->
+<p align="center">
+  <a href="https://github.com/HP-69/NanoDB">
+    <img src="assets/projects/p2-header.svg" alt="NanoDB — Relational Database Engine in TypeScript" width="100%" />
+  </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js_22%2B-0f172a?style=flat-square&logo=nodedotjs&logoColor=5fa04e" alt="Node.js 22+" />
+  <img src="https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjBhNWZhIiBzdHJva2Utd2lkdGg9IjIuMiI+PGVsbGlwc2UgY3g9IjEyIiBjeT0iNS41IiByeD0iOCIgcnk9IjMiLz48cGF0aCBkPSJNNCA1LjV2MTNjMCAxLjY2IDMuNTggMyA4IDNzOC0xLjM0IDgtM3YtMTNNNCAxMmMwIDEuNjYgMy41OCAzIDggM3M4LTEuMzQgOC0zIi8+PC9zdmc%2B" alt="SQL" />
+  <img src="https://img.shields.io/badge/Zero_Deps-0f172a?style=flat-square&logo=typescript&logoColor=fb7185" alt="Zero Dependencies" />
+</p>
+
+<p align="center">
+  <img src="assets/workflows/nanodb.svg" alt="NanoDB Layered Architecture Flow" width="100%" />
+</p>
+
+- SQLite-style relational database written from scratch in **TypeScript** with **zero runtime dependencies**, organized into 7 strict layers (`repl`, `sql`, `exec`, `catalog`, `btree`, `storage`, `txn`).
+- Stores tables and secondary indexes inside a single **`MINIDB01`** file using **4 KB paged B+ trees**, cost-aware `EXPLAIN` planning, before-image rollbacks, and **CRC-32 + fsync WAL** crash recovery.
 
 <br />
 

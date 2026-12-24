@@ -18,5 +18,5 @@
   <text x="42" y="27" class="mono" font-size="13" font-weight="800" fill="#38bdf8">02</text>
   <text x="70" y="27" class="sans" font-size="17" font-weight="800" fill="#f8fafc" letter-spacing="1.4">PROJECTS &amp; ANIMATED WORKFLOWS</text>
   <rect x="8" y="38" width="944" height="2" rx="1" fill="url(#accent)" />
-  <text x="950" y="25" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8" letter-spacing="1">3 FEATURED BUILDS</text>
+  <text x="950" y="25" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#38bdf8" letter-spacing="1">6 FEATURED BUILDS</text>
 </svg>
