@@ -67,7 +67,7 @@
   <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/LangGraph-0f172a?style=flat-square&logo=langchain&logoColor=a78bfa" alt="LangGraph" />
   <img src="https://img.shields.io/badge/OpenAI_Realtime-0f172a?style=flat-square&logo=webrtc&logoColor=fb7185" alt="OpenAI Realtime WebRTC" />
-  <img src="https://img.shields.io/badge/Deepgram-0f172a?style=flat-square&logo=deepgram&logoColor=38bdf8" alt="Deepgram Nova-3" />
+  <img src="https://img.shields.io/badge/Deepgram-E042FF?style=flat-square" alt="Deepgram Nova-3" />
   <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=34d399" alt="PostgreSQL" />
 </p>
 
